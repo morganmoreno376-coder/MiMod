@@ -14,7 +14,6 @@
 		}
 	},
 	"requirements": [
-		{ "item": "electrum", "amount": 80 },
 		{ "item": "silicon", "amount": 40 },
 		{ "item": "graphite", "amount": 20 }
 	],
