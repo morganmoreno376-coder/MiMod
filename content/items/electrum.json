@@ -1,7 +1,7 @@
 {
 	"type": "material",
-	"name": "Electrum",
-	"description": "An alloy of silver and gold.",
-	"cost": 2.5,
+	"name": "Raw Copper",
+	"description": "Copper but raw.",
+	"cost": 0.5,
 	"color": "dcd16b"
 }
