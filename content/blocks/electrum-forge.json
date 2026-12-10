@@ -2,31 +2,21 @@
 	"type": "GenericSmelter",
 	"name": "Electrum Forge",
 	"description": "Combines molten silver and gold powder to produce electrum.",
-	"liquidCapacity": 50,
-	"outputItem": {"item": "electrum", "amount": 1},
+	"outputItem": {"item": "lead", "amount": 1},
 	"size": 2,
-	"hasPower": true,
-	"hasLiquids": true,
+	"hasPower": false,
+	"hasLiquids": false,
 	"hasItems": true,
 	"craftTime": 60,
 	"updateEffect": "smeltsmoke",
 	"consumes": {
-		"power": 0.7,
 		"items": {
 			"items": [
-				{ "item": "gold-powder", "amount": 2 }
+				{ "item": "raw-copper", "amount": 8 }
 			]
 		},
-		"liquid": {
-			"liquid": "molten-silver",
-			"amount": 1.0
-		}
-	},
 	"requirements": [
-		{ "item": "lead", "amount": 50 },
-		{ "item": "thorium", "amount": 80 },
-		{ "item": "silicon", "amount": 60 },
-		{ "item": "silver", "amount": 50 }
+		{ "item": "stone", "amount": 50 }
 	],
 	"category": "crafting",
 	"research": "silver-crucible",
