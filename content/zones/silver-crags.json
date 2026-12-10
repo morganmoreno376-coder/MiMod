@@ -23,5 +23,5 @@
     		"block": "solar-panel"
     	}
     ],
-    "resources": ["copper", "silver", "lead", "coal", "sand"]
+    "resources": ["copper", "lead", "coal", "sand"]
 }
