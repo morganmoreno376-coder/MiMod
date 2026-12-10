@@ -1,4 +1,4 @@
 {
 	"type": "OreBlock",
-	"itemDrop": "raw-copper"
+	"itemDrop": "example-mod-raw-copper"
 }
