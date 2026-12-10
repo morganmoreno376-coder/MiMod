@@ -10,7 +10,7 @@
 	"consumes": {
 		"items": {
 			"items": [
-				{ "item": "gold-powder", "amount": 1 }
+				{ "item": "copper", "amount": 1 }
 			],
 			"optional": true
 		}
