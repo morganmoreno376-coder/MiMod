@@ -17,8 +17,7 @@
 	},
 	"requirements": [
 		{ "item": "metaglass", "amount": 80 },
-		{ "item": "silicon", "amount": 60 },
-		{ "item": "electrum", "amount": 50 }
+		{ "item": "silicon", "amount": 60 }
 	],
 	"category": "power",
 	"research": "silver-crucible"
