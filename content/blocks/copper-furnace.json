@@ -1,22 +1,22 @@
 {
-	"type": "GenericSmelter",
+	"type": "GenericCrafter",
 	"name": "Copper Furnace",
-	"description": "Combines molten silver and gold powder to produce electrum.",
-	"outputItem": {"item": "copper", "amount": 1},
+	"description": "Smelts raw copper into usable copper.",
 	"size": 2,
 	"hasPower": false,
 	"hasLiquids": false,
 	"hasItems": true,
+	"itemCapacity": 20,
 	"craftTime": 60,
 	"updateEffect": "smeltsmoke",
 	"consumes": {
-		"items": {
-			"items": [
-				{ "item": "raw-copper", "amount": 8 }
-			]
-		}}
+		"items": [
+			"mimod-raw-copper/8"
+		]
+	},
+	"outputItem": "copper/1",
 	"requirements": [
-		{ "item": "stone", "amount": 50 }
+		"mimod-stone/50"
 	],
 	"category": "crafting",
 	"research": "core-shard",
