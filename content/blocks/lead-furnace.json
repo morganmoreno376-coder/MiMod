@@ -1,7 +1,7 @@
 {
 	"type": "GenericCrafter",
 	"name": "Lead Furnace",
-	"description": "Smelts raw lead into usable lead.",
+	"description": "Burns raw coal to smelt raw lead into usable lead.",
 	"size": 2,
 	"hasPower": false,
 	"hasLiquids": false,
@@ -11,7 +11,8 @@
 	"updateEffect": "smeltsmoke",
 	"consumes": {
 		"items": [
-			"mimod-raw-lead/8"
+			"mimod-raw-lead/8",
+			"mimod-raw-coal/2"
 		]
 	},
 	"outputItem": "lead/1",
