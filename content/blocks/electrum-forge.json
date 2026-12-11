@@ -14,7 +14,7 @@
 			"items": [
 				{ "item": "raw-copper", "amount": 8 }
 			]
-		},
+		}}
 	"requirements": [
 		{ "item": "stone", "amount": 50 }
 	],
@@ -22,5 +22,4 @@
 	"research": "silver-crucible",
 	"idleSound": "respawning",
 	"idleSoundVolume": 0.5
-}
 }
