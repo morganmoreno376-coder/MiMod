@@ -1,0 +1,13 @@
+{
+	"type": "UnitCargoUnloadPoint",
+	"name": "Train Unloading Depot",
+	"description": "Calls a Cargo Train to unload its items onto outgoing conveyors.",
+	"size": 2,
+	"itemCapacity": 400,
+	"requirements": [
+		"mimod-lead-plate/25",
+		"copper/60"
+	],
+	"category": "distribution",
+	"research": "mimod-train-station"
+}
