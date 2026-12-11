@@ -1,6 +1,6 @@
 {
 	"type": "GenericSmelter",
-	"name": "Electrum Forge",
+	"name": "Copper Furnace",
 	"description": "Combines molten silver and gold powder to produce electrum.",
 	"outputItem": {"item": "copper", "amount": 1},
 	"size": 2,
