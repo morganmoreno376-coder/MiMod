@@ -1,0 +1,8 @@
+{
+	"name": "Raw Coal",
+	"description": "Dirty, unrefined coal chunks mined from the ground. Barely burns on its own.",
+	"flammability": 0.3,
+	"hardness": 1,
+	"cost": 0.5,
+	"color": "2c2c2c"
+}
