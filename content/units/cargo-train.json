@@ -1,15 +1,12 @@
 {
 	"type": "tether",
 	"name": "Cargo Train",
-	"description": "Heavy automated freight train that hauls items between stations.",
+	"description": "Heavy ground freight train. Cannot pass over buildings—requires clear tracks between stations.",
 	"controller": "CargoAI",
-	"flying": true,
-	"lowAltitude": true,
-	"shadowElevation": 0.05,
-	"drag": 0.1,
-	"accel": 0.08,
+	"flying": false,
 	"speed": 1.1,
 	"rotateSpeed": 2.5,
+	"hitSize": 12,
 	"health": 600,
 	"armor": 5,
 	"engineSize": 0,
@@ -17,6 +14,6 @@
 	"isEnemy": false,
 	"allowedInPayloads": false,
 	"playerControllable": false,
-	"physics": false,
+	"physics": true,
 	"useUnitCap": false
 }
