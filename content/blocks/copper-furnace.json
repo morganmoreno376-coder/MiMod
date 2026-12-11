@@ -2,7 +2,7 @@
 	"type": "GenericSmelter",
 	"name": "Electrum Forge",
 	"description": "Combines molten silver and gold powder to produce electrum.",
-	"outputItem": {"item": "lead", "amount": 1},
+	"outputItem": {"item": "copper", "amount": 1},
 	"size": 2,
 	"hasPower": false,
 	"hasLiquids": false,
@@ -19,7 +19,7 @@
 		{ "item": "stone", "amount": 50 }
 	],
 	"category": "crafting",
-	"research": "silver-crucible",
+	"research": "core-shard",
 	"idleSound": "respawning",
 	"idleSoundVolume": 0.5
 }
