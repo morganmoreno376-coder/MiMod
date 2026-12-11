@@ -1,0 +1,23 @@
+{
+	"type": "UnitCargoLoader",
+	"name": "Train Loading Station",
+	"description": "Constructs a Cargo Train from Engines and Lead Plates, then loads items into it for transport.",
+	"size": 3,
+	"buildTime": 240,
+	"unitType": "mimod-cargo-train",
+	"unitRequirements": [
+		"mimod-engine/2",
+		"mimod-lead-plate/15"
+	],
+	"itemCapacity": 400,
+	"consumes": {
+		"power": 1.5
+	},
+	"requirements": [
+		"copper/120",
+		"lead/100",
+		"silicon/60"
+	],
+	"category": "distribution",
+	"research": "mimod-lead-furnace"
+}
