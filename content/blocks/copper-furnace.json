@@ -1,7 +1,7 @@
 {
 	"type": "GenericCrafter",
 	"name": "Copper Furnace",
-	"description": "Smelts raw copper into usable copper.",
+	"description": "Burns raw coal to smelt raw copper into usable copper.",
 	"size": 2,
 	"hasPower": false,
 	"hasLiquids": false,
@@ -11,7 +11,8 @@
 	"updateEffect": "smeltsmoke",
 	"consumes": {
 		"items": [
-			"mimod-raw-copper/8"
+			"mimod-raw-copper/8",
+			"mimod-raw-coal/2"
 		]
 	},
 	"outputItem": "copper/1",
