@@ -1,13 +1,16 @@
 {
 	"type": "UnitCargoLoader",
 	"name": "Train Loading Station",
-	"description": "Builds a Cargo Train and loads items into it for long-distance transport.",
+	"description": "Constructs a Cargo Train using water and power, then loads items into it for transport.",
 	"size": 3,
-	"unitBuildTime": 240,
+	"hasPower": true,
+	"hasLiquids": true,
+	"unitBuildTime": 300,
 	"unitType": "mimod-cargo-train",
 	"itemCapacity": 400,
 	"consumes": {
-		"power": 1.5
+		"power": 1.5,
+		"liquid": "water/0.2"
 	},
 	"requirements": [
 		"mimod-engine/4",
