@@ -1,0 +1,18 @@
+{
+	"type": "tether",
+	"name": "Cargo Train",
+	"description": "High-capacity automated transport drone that shuttles items between stations.",
+	"flying": true,
+	"drag": 0.06,
+	"accel": 0.12,
+	"speed": 4.5,
+	"health": 600,
+	"engineOffset": 7,
+	"engineSize": 3,
+	"itemCapacity": 200,
+	"isEnemy": false,
+	"allowedInPayloads": false,
+	"playerControllable": false,
+	"physics": false,
+	"useUnitCap": false
+}
